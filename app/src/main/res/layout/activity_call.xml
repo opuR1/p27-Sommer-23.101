@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".CallActivity">
+
+    <LinearLayout
+        android:id="@+id/llCallInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="60dp"
+        android:paddingHorizontal="24dp">
+
+        <ImageView
+            android:id="@+id/ivCallDriverAvatar"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@drawable/profile"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvCallDriverName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chinonso James"
+            android:textColor="@color/blue"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvCallDriverPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+234 6064 353 536"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="calling..."
+            android:textColor="@color/blue"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/panelControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/llCallInfo"
+        android:layout_marginHorizontal="60dp"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/bg_call_panel"
+        android:orientation="vertical"
+        android:paddingVertical="45dp">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:alignmentMode="alignBounds"
+            android:columnOrderPreserved="false">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="30dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_plus" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="30dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_pause" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="30dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_videocam" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_volume" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_micoff" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_columnWeight="1"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_dialpad" />
+        </GridLayout>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btnCallEnd"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_below="@id/panelControls"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_call_end"
+        android:padding="20dp"
+        android:src="@drawable/ic_callend"
+        android:clickable="true"
+        android:focusable="true" />
+
+</RelativeLayout>
