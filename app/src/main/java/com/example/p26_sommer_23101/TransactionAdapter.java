@@ -71,7 +71,6 @@ public class TransactionAdapter extends RecyclerView.Adapter<TransactionAdapter.
             tvDescription.setText(transaction.getDescription());
             tvDate.setText(transaction.getDate());
 
-            // Устанавливаем цвет в зависимости от знака суммы
             if (transaction.isNegative()) {
                 tvAmount.setTextColor(ContextCompat.getColor(itemView.getContext(), R.color.red));
             } else {

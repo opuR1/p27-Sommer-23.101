@@ -17,7 +17,7 @@ public class PackageActivity extends AppCompatActivity {
         setContentView(R.layout.activity_package);
 
         ImageView btnBack = findViewById(R.id.btn_back);
-        btnBack.setOnClickListener(v -> finish()); // Закрывает Activity
+        btnBack.setOnClickListener(v -> finish());
 
         MaterialButton btnReport = findViewById(R.id.btn_report);
         MaterialButton btnSuccessful = findViewById(R.id.btn_successful);

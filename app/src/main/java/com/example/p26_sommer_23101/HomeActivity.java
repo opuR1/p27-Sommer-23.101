@@ -1,7 +1,9 @@
 package com.example.p26_sommer_23101;
 
+import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
@@ -14,7 +16,7 @@ public class HomeActivity extends AppCompatActivity {
 
     private TextView tvTitleCustomer, tvDescCustomer, tvTitlePackage, tvDescPackage;
     private TextView tvTitleWallet, tvDescWallet, tvTitleChats, tvDescChats;
-    private ImageView ivIconCustomer, ivIconPackage, ivIconWallet, ivIconChats;
+    private ImageView ivIconCustomer, ivIconPackage, ivIconWallet, ivIconChats, btnTrack, btnProfile, btnWallet;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,6 +25,9 @@ public class HomeActivity extends AppCompatActivity {
 
         initViews();
 
+        btnWallet = findViewById(R.id.btn_wallet);
+        btnProfile = findViewById(R.id.btn_profile);
+        btnTrack = findViewById(R.id.btn_track);
         cardCustomerCare.setOnClickListener(v -> selectCard(cardCustomerCare));
         cardSendPackage.setOnClickListener(v -> selectCard(cardSendPackage));
         cardFundWallet.setOnClickListener(v -> selectCard(cardFundWallet));
@@ -31,6 +36,30 @@ public class HomeActivity extends AppCompatActivity {
 
             android.content.Intent intent = new android.content.Intent(HomeActivity.this, ChatsActivity.class);
             startActivity(intent);
+        });
+
+        btnProfile.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, ProfileActivity.class);
+                startActivity(intent);
+            }
+        });
+
+        btnWallet.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, MainActivity.class);
+                startActivity(intent);
+            }
+        });
+
+        btnTrack.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, TrackActivity.class);
+                startActivity(intent);
+            }
         });
     }
 
